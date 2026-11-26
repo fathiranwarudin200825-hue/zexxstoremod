@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0a0c">
+  <meta name="description" content="ZEXX STORE — katalog produk, pembayaran QRIS, dan dukungan pelanggan langsung.">
+  <title>ZEXX STORE — Belanja Digital</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800;1,900&family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/store.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <div class="topline"><span>◆</span> ZEXX STORE <i></i> PEMBAYARAN QRIS <span>◆</span></div>
+  <header class="header"><div class="shell nav">
+    <a class="brand" href="/" aria-label="ZEXX STORE beranda"><img src="/assets/mark.svg" alt=""><span>ZEXX<b>STORE</b><small>DIGITAL STORE</small></span></a>
+    <nav aria-label="Menu utama"><a href="#katalog" class="nav-active">Katalog</a><button class="plain" data-view="history">Riwayat</button><button class="plain" data-view="chat">CS Center</button></nav>
+    <div class="nav-tools"><a class="square search-link" href="#katalog" aria-label="Cari produk" data-icon="search"></a><button class="button red" id="account" data-view="account"><span data-icon="user"></span> <span id="account-label">Masuk</span></button></div>
+  </div></header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"><svg viewBox="0 0 590 380" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="wire" x2="1" y2="1"><stop stop-color="#ff364e"/><stop offset="1" stop-color="#420511"/></linearGradient><linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff3f4"/><stop offset=".34" stop-color="#ff6676"/><stop offset=".62" stop-color="#ff152f"/><stop offset="1" stop-color="#75081e"/></linearGradient><linearGradient id="edge" x2="1" y2="1"><stop stop-color="#fff1f2"/><stop offset="1" stop-color="#ff3047"/></linearGradient><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#ff6276" stroke-opacity=".15"/></pattern><radialGradient id="halo"><stop stop-color="#eb1134" stop-opacity=".59"/><stop offset="1" stop-color="#420615" stop-opacity="0"/></radialGradient></defs><ellipse cx="337" cy="191" rx="249" ry="186" fill="url(#halo)"/><path d="M35 0h555v380H35z" fill="url(#grid)" opacity=".6"/><g fill="none" stroke="url(#wire)"><circle cx="338" cy="193" r="147" opacity=".55"/><circle cx="338" cy="193" r="132" stroke-dasharray="3 6" opacity=".9"/><circle cx="338" cy="193" r="105" opacity=".75"/><path d="M45 194h525M338 12v356" stroke-dasharray="4 6" opacity=".55"/><path d="M114 100h61l36 34m230 125 31 29h85M144 274h45l27-25m223-115 34-29h68" opacity=".7"/><path d="M203 63h-36v34m304-34h36v34M167 281v34h36m305-34v34h-36" stroke-width="2"/></g><g transform="translate(201 76) skewX(-10)"><path d="M37 26h254l-14 48-143 111h127l-18 51H-12l15-50L149 75H20z" fill="#310813" stroke="#ff3352" stroke-width="2" transform="translate(12 13)"/><path d="M37 26h254l-14 48-143 111h127l-18 51H-12l15-50L149 75H20z" fill="url(#bolt)" stroke="url(#edge)" stroke-width="2"/><path d="M37 26h254l-14 48-143 111h127" fill="none" stroke="#ffe0e5" stroke-opacity=".55" stroke-width="2"/></g><g font-family="monospace" font-size="11" fill="#fb8a9a" letter-spacing="3"><text x="119" y="82">01 / ZEXX</text><text x="450" y="321">SYS.READY</text><text x="470" y="136">◆</text><text x="142" y="236">+</text></g></svg></div>
+      <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> TOKO DIGITAL • INDONESIA</p><h1 id="hero-title">ZEXX <em>STORE</em><span>.</span></h1><p class="hero-lead">Belanja digital, bayar praktis.</p><p class="muted">Pilih produk, bayar dengan QRIS, dan pantau transaksi dalam satu tempat.</p><div class="hero-actions"><a class="button red" href="#katalog"><span data-icon="bag"></span> Jelajahi Produk <span data-icon="arrow"></span></a><button class="button secondary" data-view="history"><span data-icon="clock"></span> Cek Riwayat</button></div></div>
+      <div class="hero-index" aria-hidden="true">ZX / 001</div>
+    </section>
+    <section class="benefits" aria-label="Fitur toko"><div><span class="feature-icon" data-icon="qr"></span><span><b>Bayar pakai QRIS</b><small>Pindai dengan bank atau e-wallet</small></span></div><div><span class="feature-icon" data-icon="shield"></span><span><b>Verifikasi oleh admin</b><small>Unggah screenshot pembayaran</small></span></div><div><span class="feature-icon" data-icon="headset"></span><span><b>CS Center Live</b><small>Bot bantuan dan chat dengan admin</small></span></div></section>
+    <section id="katalog" class="catalog" aria-labelledby="catalog-title">
+      <div class="section-head"><div><p class="eyebrow"><span>◆</span> BELANJA DI ZEXX</p><h2 id="catalog-title">Katalog <em>Produk</em></h2></div><label class="search"><span data-icon="search"></span><input id="search" type="search" placeholder="Cari produk…" aria-label="Cari produk"></label></div>
+      <div id="categories" class="filters"></div><div class="catalog-meta" id="catalog-meta" aria-live="polite"></div><div id="products" class="products"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+    </section>
+    <section class="guide" id="cara-bayar"><div><p class="eyebrow"><span>◆</span> PANDUAN BELANJA</p><h2>3 langkah, <em>beres.</em></h2></div><ol><li><span>01</span><div><b>Pilih produk</b><small>Isi nama dan kontak. Tidak perlu akun.</small></div></li><li><span>02</span><div><b>Pindai QRIS</b><small>Bayar persis sesuai nominal pesanan.</small></div></li><li><span>03</span><div><b>Unggah bukti</b><small>Pantau verifikasi di Riwayat Transaksi.</small></div></li></ol></section>
+  </main>
+  <footer><div class="shell footer-inner"><a class="brand" href="/"><img src="/assets/mark.svg" alt=""><span>ZEXX<b>STORE</b></span></a><span>© ZEXX STORE · Belanja Digital</span><button class="plain" data-view="admin">Panel Admin</button></div></footer>
+  <button class="floating" data-view="chat" aria-label="Buka CS Center Live"><span data-icon="headset"></span><span>CS CENTER <b>LIVE</b></span></button>
+  <dialog id="panel" aria-labelledby="panel-title"><div class="dialog-head"><div><p class="eyebrow"><span>◆</span> ZEXX STORE</p><h2 id="panel-title"></h2></div><button class="square" id="close" aria-label="Tutup" data-icon="close"></button></div><section class="dialog-content" id="panel-content"></section></dialog>
+  <div role="status" class="toast" id="toast" hidden></div>
+</body>
+</html>
